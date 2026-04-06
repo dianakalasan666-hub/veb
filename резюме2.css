@@ -1,0 +1,25 @@
+body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 0;
+    background-color: rgb(253, 253, 253);
+    color:rgb(25, 21, 17);
+    text-align: center;
+    padding-top: 50px;
+}  
+h1 {
+    color: rgb(161, 21, 89);
+    font-size: 36px;
+}
+button {
+    padding: 10px;
+    font-size: 16px;
+    background-color: blanchedalmond;
+    color: azure;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s case;
+}
+button:hover {
+    background-color: blanchedalmond; 
+}
